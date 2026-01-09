@@ -1,11 +1,14 @@
-# rusa-cal
+# rusa-cal-prod
+
 Scripts for converting JSON-formatted calendars to Google Calendar entries.
+
+This is the repo for the production code.   Development code is in a different repository.
 
 # Notes
 
 https://developers.google.com/apps-script/articles/tutorials 
 
-QA Env Spreadsheet here:
+Configuration / Calendar Links here:
 
 https://docs.google.com/spreadsheets/d/1eJ8SycpD4vhPlK04vFBPmf8-nf50qavimlG0lgHgIUQ/ 
 
@@ -42,5 +45,4 @@ https://developers.google.com/apps-script/guides/sheets
       
 - Processing 
        - See pre-flight, above.
-
 
